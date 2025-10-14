@@ -142,7 +142,7 @@ int main(){
 */
 
 /*
-ou are required to implement the following Function 
+You are required to implement the following Function 
 def LargeSmallSum(arr)
 The function accepts an integers arr of size ’length’ as its arguments you are required to return the 
 sum of second largest  element from the even positions and second smallest from the odd position of given ‘arr’
@@ -377,9 +377,9 @@ void replaceChar(string str, char c1, char c2){
 
 int main(){
 
-    string str = "APPLE";
+    string str = "ApPlE";
     char c1 = 'A';
-    char c2 = 'P';
+    char c2 = 'p';
 
     replaceChar(str, c1, c2);
 
