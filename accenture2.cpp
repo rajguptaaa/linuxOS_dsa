@@ -188,7 +188,9 @@ int main(){
     // string str2 = "aabbcddef";
     // cout<<nonRepChar(str2)<<endl;
     // charFreq(str2);
-    // cout<<remDuplicate(str2)<<endl;  
+    string str;
+    getline(cin, str);
+    cout<<remDuplicate(str)<<endl;  
     
     // string s1 = "silent";
     // string s2 = "listen";
@@ -210,7 +212,7 @@ int main(){
     // countVC("Hello World");
     // cout<<endl;
 
-    cout<<perfectSq(16)<<endl;
+    // cout<<perfectSq(16)<<endl;
 
     return 0;
 } 
