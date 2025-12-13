@@ -45,6 +45,7 @@ int sumOfDigits(int n){
         res += n%10;
         n = n/10;
     }
+    // return res;
     return prime(res);
 }
 

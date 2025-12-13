@@ -22,8 +22,8 @@ void setMatrixZero(vector<vector<int>>& matrix){
 
     for(int i=0; i<n; i++){
         for(int j=0; j<m; j++){
-            if(row[i] || col[j]){
-                matrix[i][j] = 0;;
+            if(row[i]|| col[j]){
+                matrix[i][j] = 0;
             }
         }
     }
