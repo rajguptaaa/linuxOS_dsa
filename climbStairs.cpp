@@ -25,8 +25,8 @@ int sol2(int n){
     return dp[n];
 }
 
-// 3. Space Optimization
-int sol3(int n){
+
+int climbStairs(int n){
 
     if(n == 0 || n == 1) return 1;
     int prev1 = 1;
@@ -41,18 +41,8 @@ int sol3(int n){
     return current;
 }
 int main(){
-    int n=5;
-
-    // 1. Memoziation
-    // vector<int> dp(n+1, -1);
-    // cout<<solution(n, dp)<<endl;
-
-    // 2. Tabulation
-    cout<<sol2(n)<<endl;
-
-    // 3. Space Optimization
-    cout<<sol3(n)<<endl;
-
+    int n=4;
+    cout<<climbStairs(n)<<endl;
     return 0;
 }
 

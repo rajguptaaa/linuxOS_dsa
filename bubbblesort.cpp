@@ -1,6 +1,8 @@
 #include<iostream>
+#include<vector>
 using namespace std;
-void bubbleSort(int arr[], int n){
+void sortColors(vector<int>& arr){
+    int n = arr.size();
     for(int i=0; i<n-1; i++){
         for(int j=0; j<n-i-1; j++){
             if(arr[j]>arr[j+1]){
@@ -10,11 +12,11 @@ void bubbleSort(int arr[], int n){
     }  
 }
 int main(){
-    int a[]={2,34,5,6,7,89};
-    bubbleSort(a,6);
-    for(int i=0; i<6; i++){
+    vector<int> a={2,0,1,2,1,0};
+    sortColors(a);
+    for(int i=0; i<a.size(); i++){
         cout<<a[i]<<" ";
     }
-
+    cout<<endl;
     return 0;
 }

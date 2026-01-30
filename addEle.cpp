@@ -192,7 +192,7 @@ int main()
 
     vector<int> arr = {2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 6, 7, 8, 9, 10};
     // cout << maxOnes(arr) << endl;
-    cout<<sumK(arr, 55)<<endl;
+    cout<<sumK(arr, 12)<<endl;
 
     return 0;
 }

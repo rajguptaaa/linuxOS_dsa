@@ -3,6 +3,7 @@
 #include<vector>
 #include<unordered_map>
 #include<climits>
+#include<cmath>
 using namespace std;
 
 /*
@@ -131,23 +132,61 @@ int main(){
 }
 */
 
+// bool palindrome(string s){
+//     int l=0, r = s.length()-1;
+//     while(l <= r){
+//         if(s[l] != s[r]){
+//             return false;
+//         }
+//         l++;
+//         r--;
+//     }
+//     return true;
+// }
+
+int armStrong(int a){
+    int temp = a;
+    int countD= 0;
+    while(temp != 0){
+        int d = temp % 10;
+        countD++;
+        temp = temp/10;
+    }
+    int sum = 0;
+    while(a !=0 ){
+        int d = a % 10;
+        sum += pow(d, countD);
+        a = a/10;
+    }
+    return sum;
+}
+
 int main(){
-    int n = 5;
+    // int n = 5;
     // cin>>n;
     // vector<int> E = {7,0,5,1,3};
     // vector<int> L = {1,2,1,3,4};
 
-    vector<int> E = {3, 0, 0, 2};
-    vector<int> L = {1, 5, 1, 0};
+    // vector<int> E = {3, 0, 0, 2};
+    // vector<int> L = {1, 5, 1, 0};
 
-    int maxSoFar = INT_MIN;
-    int curr = 0;
-    for(int i=0; i<n; i++){
-        curr += E[i] - L[i];
-        curr = max(curr, 0);
-        maxSoFar = max(maxSoFar, curr);
-    }
-    cout<<maxSoFar<<endl;
+    // int maxSoFar = INT_MIN;
+    // int curr = 0;
+    // for(int i=0; i<n; i++){
+    //     curr += E[i] - L[i];
+    //     curr = max(curr, 0);
+    //     maxSoFar = max(maxSoFar, curr);
+    // }
+    // cout<<maxSoFar<<endl;
+    // string s = "racecar";
+    // if(palindrome){
+    //     cout<<"true"<<endl;
+    // }else{
+    //     cout<<"false"<<endl;
+    // }
+
+    int a = 1634;
+    cout<<armStrong(a)<<endl;
     return 0;
 }
 
